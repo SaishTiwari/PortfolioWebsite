@@ -22,7 +22,7 @@ const Experience = () => {
   const experiences = [
   {
     "title": "Java Backend Developer",
-    "company": "Yaksha Soft",
+    "company": "YSoft",
     "period": "July 2025 – February 2026",
     "description": [
       "Developed and maintained Spring Boot REST APIs for processing and validating relational data in PostgreSQL and MySQL.",
